@@ -219,15 +219,20 @@
                     <span>Code</span>
                   </a>
                 </span>
-                <!-- Dataset Link. -->
                 <span class="link-block">
-                  <a href="https://huggingface.co/datasets/Garygedegege/CADReview"
-                    class="external-link button is-normal is-rounded is-dark"
-                    style="pointer-events: none; opacity: 0.6; cursor: not-allowed;">
-                    <span class="icon" style="display: inline-flex; align-items: center;">
-                        <p style="font-size:18px; margin: 0; line-height: 1;">🤗</p>
-                    </span>
-                    <span>Dataset</span>
+                  <a href="https://huggingface.co/datasets/sunnyblack1984/cadbuilder_train_v0"
+                    target="_blank" rel="noopener noreferrer"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon" aria-hidden="true">🤗</span>
+                    <span>Training Data</span>
+                  </a>
+                </span>
+                <span class="link-block">
+                  <a href="https://huggingface.co/datasets/sunnyblack1984/cadbuilder_eval"
+                    target="_blank" rel="noopener noreferrer"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon" aria-hidden="true">🤗</span>
+                    <span>Evaluation Data</span>
                   </a>
                 </span>
             </div>
@@ -299,8 +304,6 @@
     <div class="columns is-centered has-text-centered">
       <div class="column is-six-fifths">
         <h2 class="title is-3"><em>CADBuilder</em> Dataset</h2>
-        <div class="content has-text-justified">
-        </div>
       </div>
     </div>
   </div>
@@ -309,6 +312,14 @@
     <div class="columns is-centered">
       <div class="column">
         <div class="content">
+
+          <p class="mb-3">
+            The Hugging Face release includes
+            <a href="https://huggingface.co/datasets/sunnyblack1984/cadbuilder_train_v0">44,097 training examples</a>
+            with action trajectories and
+            <a href="https://huggingface.co/datasets/sunnyblack1984/cadbuilder_eval">1,006 evaluation inputs</a>
+            without answers.
+          </p>
 
           <p class="mb-3">
             The <strong><em>CADBuilder</em></strong> dataset is introduced to support the task of 
@@ -330,7 +341,8 @@
           <ul class="mb-4">
             <li><strong>Large-scale and diverse:</strong> Over <strong>45K CAD assemblies</strong> collected from real-world datasets, covering diverse object structures.</li>
 
-            <li><strong>Multi-level assembly complexity:</strong> Each object contains <strong>2 to 15 parts</strong>, including:
+            <li><strong>Multi-level assembly complexity:</strong> Each object contains <strong>2 to 15 parts</strong>.
+              The paper reports the following counts, which differ slightly from the Hugging Face release.
               <ul>
                 <li>2–5 parts: 35,483 samples</li>
                 <li>6–10 parts: 7,302 samples</li>
